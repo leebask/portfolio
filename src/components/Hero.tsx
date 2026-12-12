@@ -1,5 +1,5 @@
 import { useLenis } from "lenis/react";
-import { ArrowDownRight, Heart, Mail, MapPin } from "lucide-react";
+import { ArrowDownRight, Download, Heart, Mail, MapPin } from "lucide-react";
 import { motion, useScroll, useTransform } from "motion/react";
 import portrait from "../assets/images/portrait.jpg";
 import { profile } from "../data/profile";
@@ -110,6 +110,16 @@ export function Hero() {
             >
               Liên hệ
             </button>
+            {profile.cv && (
+              <a
+                href={profile.cv}
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-2 rounded-full px-4 py-3 font-medium text-mute transition-colors hover:text-paper"
+              >
+                <Download className="size-4" /> CV
+              </a>
+            )}
           </motion.div>
 
           <motion.ul

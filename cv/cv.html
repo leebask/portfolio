@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Lê Bá Khánh — Fullstack Developer — CV</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  @page { size: A4; margin: 11mm 13mm 10mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --ink: #16181a; --mute: #5d6168; --line: #e3e5e8; --accent: #4d7c0f; --chip: #f3f6ec; }
+  body { font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); font-size: 9.1pt; line-height: 1.42; }
+  a { color: inherit; text-decoration: none; }
+
+  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; padding-bottom: 10px; border-bottom: 2px solid var(--ink); }
+  h1 { font-size: 24pt; font-weight: 700; letter-spacing: -0.5px; line-height: 1; }
+  h1 .dot { color: #84cc16; }
+  .role { margin-top: 5px; font-size: 11.5pt; font-weight: 500; color: var(--accent); }
+  .contact { text-align: right; font-size: 8.6pt; color: var(--mute); line-height: 1.6; }
+  .contact b { color: var(--ink); font-weight: 500; }
+
+  section { margin-top: 10px; }
+  h2 { font-size: 8.4pt; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+  h2::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+
+  .summary { color: #2b2e33; }
+
+  .job { margin-top: 2px; }
+  .job + .job { margin-top: 10px; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .job-title { font-weight: 600; font-size: 10.2pt; }
+  .job-title span { font-weight: 400; color: var(--mute); }
+  .when { font-family: 'JetBrains Mono', monospace; font-size: 8.2pt; color: var(--mute); white-space: nowrap; }
+  .award { margin-top: 2px; font-size: 8.4pt; color: var(--accent); font-weight: 500; }
+
+  ul { list-style: none; margin-top: 4px; }
+  li { position: relative; padding-left: 12px; margin-top: 3px; }
+  li::before { content: ''; position: absolute; left: 2px; top: 0.62em; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); }
+  li b { font-weight: 600; }
+  .tech { color: var(--mute); font-size: 8.4pt; }
+
+  .skills { display: grid; grid-template-columns: 118px 1fr; row-gap: 4px; column-gap: 10px; }
+  .skills dt { font-weight: 600; }
+  .skills dd { color: #2b2e33; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+</style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Lê Bá Khánh<span class="dot">.</span></h1>
+      <div class="role">Fullstack Developer · Java · Go · React</div>
+    </div>
+    <div class="contact">
+      Ho Chi Minh City, Vietnam<br />
+      <a href="mailto:lebakhanh.work@gmail.com"><b>lebakhanh.work@gmail.com</b></a><br />
+      <a href="https://lebakhanh.vercel.app/">lebakhanh.vercel.app</a> ·
+      <a href="https://github.com/leebask">github.com/leebask</a><br />
+      <a href="https://www.linkedin.com/in/le-khanh-leebask/">linkedin.com/in/le-khanh-leebask</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p class="summary">
+      Fullstack developer with 4+ years at Mobile World Investment Corporation (MWG), Vietnam's largest retail chain,
+      building the systems behind thousands of stores: realtime monitoring and early warning, IoT devices, company-wide SSO,
+      WebSocket infrastructure and payment automation integrated with ERP. Backend in Java/Spring Boot and Go, frontend in
+      React/TypeScript, data streaming with Kafka, Flink CDC and Airflow. Recognized as Outstanding Employee in 2024 and 2025.
+    </p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title">Full Stack Developer <span>· Mobile World Investment Corporation (MWG)</span></div>
+        <div class="when">Apr 2022 – Present</div>
+      </div>
+      <div class="award">Outstanding Employee 2024 · Outstanding Employee 2025</div>
+      <ul>
+        <li><b>Early Warning System (EWS):</b> detects store anomalies (doors opened or closed off-schedule, devices offline) and alerts the monitoring team within seconds. Built on 9 Flink CDC jobs and 13 Airflow DAGs feeding per-event Kafka topics, with a Spring Boot backend and two React frontends (configuration and live monitoring). <span class="tech">Spring Boot, Kafka, Flink CDC, Airflow, React</span></li>
+        <li><b>Go realtime gateway:</b> shared WebSocket core behind a reverse proxy and a NATS cluster, scaling horizontally without sticky sessions. Powers anti-theft alerts, ERP notifications and QR-code SSO login; ingests events from Kafka, caches with Hazelcast, exposes Prometheus metrics. <span class="tech">Go, Gin, gorilla/websocket, NATS, Kafka</span></li>
+        <li><b>Electricity payment automation:</b> multi-threaded Python crawlers collect invoices and payment notices from 5 regional utilities (captcha solving, PDF parsing of due dates and bank accounts). A Spring Boot service reconciles them and creates payment requests, settlements and expense bookings through the ERP accounting API, using idempotent business keys and an explicit UNKNOWN state on ERP timeouts to prevent double payments. <span class="tech">Spring Boot, PostgreSQL, Python, React, Keycloak</span></li>
+        <li><b>Company-wide SSO on Keycloak:</b> custom Java extension adding an OTP step to the login flow; near-realtime user sync from HR systems via Kafka CDC with API fallback; Go tooling for bulk role assignment across realms; authorization with Cerbos.</li>
+        <li><b>Store operations tooling:</b> RMS realtime monitoring console with live camera view (React, Redux Toolkit, WebSocket, WebRTC); IoT and e-ink platform for price tags, air conditioning and telemetry, including an e-ink template designer with live preview (TypeScript, Zustand, Monaco).</li>
+        <li><b>Livestream commerce API:</b> Go modular monolith with LiveKit tokens, deduplicated webhooks, Redis viewer counts and Pub/Sub events.</li>
+        <li>Contributed to 35+ Spring Boot microservices; CI/CD with Docker, Jenkins and GitLab.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title">Freelance Fullstack Developer <span>· Independent clients</span></div>
+        <div class="when">2023 – Present</div>
+      </div>
+      <ul>
+        <li><b>KOL booking platform:</b> marketplace connecting brands with KOLs/KOCs to discover and book collaborations.</li>
+        <li><b>Fintech product:</b> fullstack development for a client's digital finance product.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Languages</dt><dd>Java, Go, TypeScript, JavaScript, Python, SQL</dd>
+      <dt>Frontend</dt><dd>React, Vite, TanStack Query/Router/Table, Zustand, Redux Toolkit/Saga, Tailwind CSS, shadcn/ui, Ant Design, MUI, Micro Frontends, Vitest</dd>
+      <dt>Backend</dt><dd>Spring Boot, Node.js, Gin, REST/OpenAPI, WebSocket, microservices, Saga/CQRS</dd>
+      <dt>Data &amp; streaming</dt><dd>Kafka, Debezium/Flink CDC, Airflow, PostgreSQL, SQL Server, Redis, Hazelcast, Couchbase, MinIO, MQTT, Firebase</dd>
+      <dt>Identity &amp; DevOps</dt><dd>Keycloak (OIDC/OAuth2, OTP), Cerbos, Docker, Jenkins, GitLab CI, Nginx, Graylog, Prometheus, LiveKit, WebRTC</dd>
+    </dl>
+  </section>
+
+  <div class="two">
+    <section>
+      <h2>Education</h2>
+      <div class="job-head">
+        <div class="job-title">Posts and Telecommunications Institute of Technology (PTIT)</div>
+      </div>
+      <div class="job-head" style="margin-top:2px">
+        <div>Engineer's degree, Software Engineering</div>
+        <div class="when">2018 – 2023</div>
+      </div>
+    </section>
+    <section>
+      <h2>Beyond code</h2>
+      <p>Content creator and affiliate marketer: Facebook page with 50K followers, YouTube channel with 5K subscribers. Brings a creator's view of audience and conversion to products like KOL booking.</p>
+    </section>
+  </div>
+</body>
+</html>

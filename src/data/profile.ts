@@ -40,7 +40,7 @@ export const profile = {
   ],
   // Góc nhỏ cá nhân, hiện ở chân trang
   love: { label: "Chuyện của tụi mình", href: "https://khanhdung.vercel.app/" },
-  cv: "", // TODO: link CV (để trống thì ẩn nút)
+  cv: "/LeBaKhanh-CV.pdf",
 };
 
 export const about = {

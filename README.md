@@ -23,3 +23,8 @@ Tìm `TODO` để điền email, GitHub/LinkedIn, link CV, thời gian làm vi�
 ## Deploy
 
 Vercel/Netlify: build command `pnpm build`, output `dist`.
+
+## CV
+
+- File tải về: `public/LeBaKhanh-CV.pdf` (nút "CV" ở hero và "Tải CV" ở mục Liên hệ).
+- Nguồn: `cv/cv.html`. Sửa xong mở bằng Chrome → In (⌘P) → Lưu thành PDF, khổ A4, lề "Mặc định", bật "Đồ họa nền", rồi ghi đè `public/LeBaKhanh-CV.pdf`.
