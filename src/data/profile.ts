@@ -29,7 +29,6 @@ export const profile = {
     {
       label: "Facebook",
       handle: "Leebask.K",
-      stat: "50K followers",
       href: "https://www.facebook.com/Leebask.K/",
     },
     {
@@ -49,7 +48,7 @@ export const about = {
     "Mình là fullstack developer, hơn 4 năm làm ở khối IT của Thế Giới Di Động — chuỗi bán lẻ lớn nhất Việt Nam, nơi một lỗi nhỏ có thể lặp lại ở hàng nghìn siêu thị cùng lúc. Vì thế mình quen nghĩ theo hướng hệ thống: dữ liệu đi từ đâu, hỏng ở đâu, và ai cần biết ngay khi nó hỏng.",
     "Phía backend mình chủ yếu viết Java Spring Boot theo microservice, Go cho những service cần gọn và nhanh, Python cho crawler và xử lý dữ liệu. Phía frontend mình đi từ Webpack + Redux thời đầu tới Vite, TanStack, Zustand và shadcn/ui bây giờ.",
     "Mình cũng hay làm những bài toán chạm tới tiền và nghiệp vụ kế toán — nơi dữ liệu sai một dòng là sai một phiếu chi — nên rất để ý tới tính đúng, khóa nghiệp vụ và log truy vết.",
-    "Ngoài code, mình làm content và affiliate marketing trên Facebook (50K followers) và YouTube (5K subscribers). Tự xây kênh giúp mình hiểu người dùng, nội dung và chuyển đổi từ phía creator — điều mình mang vào cả những sản phẩm như nền tảng booking KOL.",
+    "Ngoài code, mình làm content và affiliate marketing: một kênh Facebook 50K followers và YouTube 5K subscribers. Tự xây kênh giúp mình hiểu người dùng, nội dung và chuyển đổi từ phía creator — điều mình mang vào cả những sản phẩm như nền tảng booking KOL.",
   ],
   stats: [
     { value: "4+", label: "năm làm fullstack tại MWG" },
