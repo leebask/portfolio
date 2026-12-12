@@ -1,7 +1,7 @@
 import { Link2 } from "lucide-react";
-import { FacebookIcon, LinkedInIcon, YouTubeIcon } from "./BrandIcons";
+import { FacebookIcon, GitHubIcon, LinkedInIcon, YouTubeIcon } from "./BrandIcons";
 
-const map = { LinkedIn: LinkedInIcon, Facebook: FacebookIcon, YouTube: YouTubeIcon };
+const map = { GitHub: GitHubIcon, LinkedIn: LinkedInIcon, Facebook: FacebookIcon, YouTube: YouTubeIcon };
 
 export function SocialIcon({ label, className }: { label: string; className?: string }) {
   const Icon = map[label as keyof typeof map];

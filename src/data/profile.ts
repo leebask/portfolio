@@ -22,6 +22,11 @@ export const profile = {
       href: "https://www.linkedin.com/in/le-khanh-leebask/",
     },
     {
+      label: "GitHub",
+      handle: "leebask",
+      href: "https://github.com/leebask",
+    },
+    {
       label: "Facebook",
       handle: "Leebask.K",
       stat: "50K followers",

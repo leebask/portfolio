@@ -33,10 +33,10 @@ export function Contact() {
           </h2>
         </Reveal>
 
-        <div className="mt-14 grid gap-4 sm:grid-cols-3">
+        <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <Reveal
             delay={0.1}
-            className="group relative overflow-hidden rounded-3xl border border-signal/30 bg-signal/[0.06] p-6 sm:col-span-3 md:p-8"
+            className="group relative overflow-hidden rounded-3xl border border-signal/30 bg-signal/[0.06] p-6 md:p-8 col-span-full"
           >
             <div className="flex flex-wrap items-end justify-between gap-6">
               <div className="min-w-0">
@@ -111,7 +111,7 @@ export function Contact() {
             </Reveal>
           ))}
 
-          <Reveal delay={0.35} className="sm:col-span-3">
+          <Reveal delay={0.35} className="col-span-full">
             <a
               href={profile.love.href}
               target="_blank"
