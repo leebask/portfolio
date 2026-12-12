@@ -48,26 +48,25 @@ export function Hero() {
           </motion.p>
 
           <h1 className="mt-2 text-6xl font-semibold leading-[0.95] tracking-tight sm:text-7xl md:text-8xl">
-            {nameParts.map((w, i) => (
-              <motion.span
-                key={i}
-                initial={{ opacity: 0, y: "0.35em", filter: "blur(10px)" }}
-                animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                transition={{ duration: 0.9, delay: 0.2 + i * 0.1, ease }}
-                className="inline-block"
-              >
-                {w}
-                {i < nameParts.length - 1 && " "}
-              </motion.span>
-            ))}
-            <motion.span
-              initial={{ opacity: 0, scale: 0 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.5, delay: 0.6, ease }}
-              className="inline-block text-signal"
-            >
-              .
-            </motion.span>
+            {nameParts.map((w, i) => {
+              const last = i === nameParts.length - 1;
+              return (
+                <motion.span
+                  key={i}
+                  initial={{ opacity: 0, y: "0.35em", filter: "blur(10px)" }}
+                  animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+                  transition={{ duration: 0.9, delay: 0.2 + i * 0.1, ease }}
+                  className="inline-block whitespace-nowrap"
+                >
+                  {w}
+                  {last ? (
+                    <span className="text-signal">.</span>
+                  ) : (
+                    "\u00a0"
+                  )}
+                </motion.span>
+              );
+            })}
           </h1>
 
           <motion.p
